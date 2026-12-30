@@ -1,0 +1,212 @@
+{
+ "archives-2015": {
+  "site": "archives",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20150615210257id_/http://www.archives.gov/",
+  "bytes": 19643,
+  "fetched": "2026-12-30"
+ },
+ "archives-2019": {
+  "site": "archives",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190616012150id_/https://www.archives.gov/",
+  "bytes": 22365,
+  "fetched": "2026-12-30"
+ },
+ "bls-2019": {
+  "site": "bls",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190615185134id_/https://www.bls.gov/",
+  "bytes": 76299,
+  "fetched": "2026-12-30"
+ },
+ "bls-2023": {
+  "site": "bls",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20230616051954id_/https://www.bls.gov/",
+  "bytes": 73367,
+  "fetched": "2026-12-30"
+ },
+ "cdc-2015": {
+  "site": "cdc",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20150615222955id_/http://www.cdc.gov/",
+  "bytes": 54139,
+  "fetched": "2026-12-30"
+ },
+ "cdc-2019": {
+  "site": "cdc",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190615232604id_/https://www.cdc.gov/",
+  "bytes": 242671,
+  "fetched": "2026-12-30"
+ },
+ "census-2019": {
+  "site": "census",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190615044353id_/https://www.census.gov/",
+  "bytes": 137417,
+  "fetched": "2026-12-30"
+ },
+ "census-2023": {
+  "site": "census",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20230615232022id_/https://www.census.gov/",
+  "bytes": 186271,
+  "fetched": "2026-12-30"
+ },
+ "dol-2015": {
+  "site": "dol",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20150615181545id_/http://www.dol.gov/",
+  "bytes": 78005,
+  "fetched": "2026-12-30"
+ },
+ "dol-2019": {
+  "site": "dol",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190615195930id_/https://www.dol.gov/",
+  "bytes": 82981,
+  "fetched": "2026-12-30"
+ },
+ "ed-2015": {
+  "site": "ed",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20150615181834id_/http://www.ed.gov/",
+  "bytes": 29211,
+  "fetched": "2026-12-30"
+ },
+ "ed-2019": {
+  "site": "ed",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190615211010id_/https://www.ed.gov/",
+  "bytes": 29969,
+  "fetched": "2026-12-30"
+ },
+ "epa-2015": {
+  "site": "epa",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20150616005211id_/http://www.epa.gov/",
+  "bytes": 54162,
+  "fetched": "2026-12-30"
+ },
+ "epa-2019": {
+  "site": "epa",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190616002345id_/https://www.epa.gov/",
+  "bytes": 38664,
+  "fetched": "2026-12-30"
+ },
+ "fda-2019": {
+  "site": "fda",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190615193246id_/https://www.fda.gov/",
+  "bytes": 53420,
+  "fetched": "2026-12-30"
+ },
+ "fda-2023": {
+  "site": "fda",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20230615221038id_/https://www.fda.gov/",
+  "bytes": 55837,
+  "fetched": "2026-12-30"
+ },
+ "nih-2015": {
+  "site": "nih",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20150616092438id_/http://nih.gov/",
+  "bytes": 38823,
+  "fetched": "2026-12-30"
+ },
+ "nih-2019": {
+  "site": "nih",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190615232859id_/https://www.nih.gov/",
+  "bytes": 67408,
+  "fetched": "2026-12-30"
+ },
+ "noaa-2015": {
+  "site": "noaa",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20150615181341id_/http://www.noaa.gov/",
+  "bytes": 29609,
+  "fetched": "2026-12-30"
+ },
+ "noaa-2019": {
+  "site": "noaa",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190615232413id_/https://www.noaa.gov/",
+  "bytes": 50070,
+  "fetched": "2026-12-30"
+ },
+ "ons-2019": {
+  "site": "ons",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190616103112id_/https://www.ons.gov.uk/",
+  "bytes": 32985,
+  "fetched": "2026-12-30"
+ },
+ "ons-2023": {
+  "site": "ons",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20230615145905id_/https://www.ons.gov.uk/",
+  "bytes": 51287,
+  "fetched": "2026-12-30"
+ },
+ "sec-2019": {
+  "site": "sec",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190616053048id_/https://www.sec.gov/",
+  "bytes": 84291,
+  "fetched": "2026-12-30"
+ },
+ "sec-2023": {
+  "site": "sec",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20230616000854id_/https://www.sec.gov/",
+  "bytes": 96489,
+  "fetched": "2026-12-30"
+ },
+ "ssa-2019": {
+  "site": "ssa",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190616014038id_/https://www.ssa.gov/",
+  "bytes": 32990,
+  "fetched": "2026-12-30"
+ },
+ "ssa-2023": {
+  "site": "ssa",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20230616005306id_/https://www.ssa.gov/",
+  "bytes": 105169,
+  "fetched": "2026-12-30"
+ },
+ "usda-2019": {
+  "site": "usda",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190615231922id_/https://www.usda.gov/",
+  "bytes": 35582,
+  "fetched": "2026-12-30"
+ },
+ "usda-2023": {
+  "site": "usda",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20230616002200id_/https://www.usda.gov/",
+  "bytes": 47743,
+  "fetched": "2026-12-30"
+ },
+ "uspto-2019": {
+  "site": "uspto",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20190615230505id_/https://www.uspto.gov/",
+  "bytes": 103589,
+  "fetched": "2026-12-30"
+ },
+ "uspto-2023": {
+  "site": "uspto",
+  "split": "test",
+  "snapshot": "https://web.archive.org/web/20230616075725id_/https://www.uspto.gov/",
+  "bytes": 132108,
+  "fetched": "2026-12-30"
+ }
+}

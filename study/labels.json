@@ -1,0 +1,1660 @@
+[
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "LinkedIn",
+  "selector": "a.uscb-layout-row:nth-of-type(3)",
+  "did": "opens linkedin.com/company/us-census-bureau",
+  "truth": "same",
+  "gold": [
+   "Linkedln|opens linkedin.com/company/us-census-bureau"
+  ]
+ },
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "FOIA",
+  "selector": "div.uscb-layout-row-gt-md:nth-of-type(6) > a.uscb-footer-link",
+  "did": "opens census.gov/foia",
+  "truth": "same",
+  "gold": [
+   "FOIA|opens census.gov/foia"
+  ]
+ },
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "USA.gov",
+  "selector": "div.uscb-layout-row-gt-md:nth-of-type(8) > a.uscb-footer-link",
+  "did": "opens usa.gov/",
+  "truth": "same",
+  "gold": [
+   "USA.gov|opens usa.gov/"
+  ]
+ },
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "Newsroom",
+  "selector": "div.uscb-footer-side-links:nth-of-type(1) > div.uscb-layout-column > a:nth-of-type(1)",
+  "did": "opens census.gov/newsroom.html",
+  "truth": "same",
+  "gold": [
+   "News|opens census.gov/newsroom.html"
+  ]
+ },
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "All Visualizations",
+  "selector": "#List_80687421 > div.uscb-layout-row:nth-of-type(3) > a.uscb-primary-button",
+  "did": "opens census.gov/library/visualizations.html",
+  "truth": "same",
+  "gold": [
+   "Infographics and Visualizations|opens census.gov/library/visualizations.html",
+   "Visualizations|opens census.gov/library/visualizations.html"
+  ]
+ },
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "Stats for Stories",
+  "selector": "div.uscb-footer-side-links:nth-of-type(1) > div.uscb-layout-column > a:nth-of-type(4)",
+  "did": "opens census.gov/newsroom/stories.html",
+  "truth": "same",
+  "gold": [
+   "Stats for Stories|opens census.gov/newsroom/stories.html"
+  ]
+ },
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "View All Stories",
+  "selector": "#List_1633626339 > div.uscb-layout-row:nth-of-type(3) > a.uscb-primary-button",
+  "did": "opens census.gov/AmericaCounts",
+  "truth": "same",
+  "gold": [
+   "America Counts: Stories|opens census.gov/AmericaCounts",
+   "America Counts|opens census.gov/AmericaCounts"
+  ]
+ },
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "Skip to content",
+  "selector": "a.uscb-header-nav-skip",
+  "did": "opens census.gov#content",
+  "truth": "same",
+  "gold": [
+   "Skip Header|opens census.gov#content"
+  ]
+ },
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "Data Protection and Privacy Policy",
+  "selector": "div.uscb-layout-row-gt-md:nth-of-type(4) > a.uscb-footer-link",
+  "did": "opens census.gov/privacy",
+  "truth": "same",
+  "gold": [
+   "Data Protection and Privacy Policy|opens census.gov/privacy"
+  ]
+ },
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "Twitter",
+  "selector": "div.uscb-layout-row:nth-of-type(1) > a.uscb-layout-row:nth-of-type(2)",
+  "did": "opens twitter.com/uscensusbureau",
+  "truth": "same",
+  "gold": [
+   "Twitter|opens twitter.com/uscensusbureau"
+  ]
+ },
+ {
+  "old": "census-2019",
+  "new": "census-2023",
+  "name": "YouTube",
+  "selector": "div.uscb-layout-row:nth-of-type(2) > a.uscb-layout-row:nth-of-type(1)",
+  "did": "opens youtube.com/user/uscensusbureau",
+  "truth": "same",
+  "gold": [
+   "YouTube|opens youtube.com/user/uscensusbureau"
+  ]
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "Search The CDC",
+  "selector": "#searchArea-two-column > form.searchForm > fieldset.search-form-wrapper > div.search-input-wrapper:nth-of-type(2) > div.search-input:nth-of-type(2) > label > input",
+  "did": "types into field 'query' for search, sent to search.cdc.gov/search",
+  "truth": "same",
+  "gold": [
+   "Search|types into field 'query' for search, sent to search.cdc.gov/search"
+  ]
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "Search The CDC",
+  "selector": "#searchArea-two-column > form.searchForm > fieldset.search-form-wrapper > div.search-form-checkbox:nth-of-type(1) > label.subset > input",
+  "did": "toggles into field 'subset' for search, sent to search.cdc.gov/search",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "Centers for Disease Control and Prevention",
+  "selector": "li.content-source > a",
+  "did": "opens cdc.gov/",
+  "truth": "same",
+  "gold": [
+   "CDC Home|opens cdc.gov/",
+   "Centers for Disease Control and Prevention. CDC twenty four seven. Saving Lives, Protecting People|opens cdc.gov/",
+   "Email|opens cdc.gov/",
+   "Facebook|opens cdc.gov/",
+   "Twitter|opens cdc.gov/"
+  ]
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "More",
+  "selector": "div.span6:nth-of-type(1) > div.syndicate > div.mSyndicate > div.rx-row > p.morelink:nth-of-type(2) > a",
+  "did": "opens cdc.gov/vhf/ebola",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "Radiation Emergencies",
+  "selector": "li.dropdown:nth-of-type(4) > ul.dropdown-menu > li > div.yamm-content > div.row > div.span5:nth-of-type(1) > ul.list-block > li:nth-of-type(5) > a",
+  "did": "opens emergency.cdc.gov/radiation",
+  "truth": "same",
+  "gold": [
+   "Radiation Emergencies|opens emergency.cdc.gov/radiation"
+  ]
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "K",
+  "selector": "div.a2z-bar:nth-of-type(3) > div > ul > li:nth-of-type(11) > a",
+  "did": "opens cdc.gov/az/k.html",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "More",
+  "selector": "li:nth-of-type(6) > p.somemore > a",
+  "did": "opens wwwnc.cdc.gov/travel",
+  "truth": "same",
+  "gold": [
+   "More|opens wwwnc.cdc.gov/travel",
+   "Travelers’ Health|opens wwwnc.cdc.gov/travel"
+  ]
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "Rates of new melanomas – deadly skin cancers – have doubled over last three decades",
+  "selector": "div.news_outbreaks:nth-of-type(2) > div.news_outbreaks_data > ul > li:nth-of-type(2) > a",
+  "did": "opens cdc.gov/media/releases/2015/p0602-melanoma-cancer.html",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "Mobile Apps",
+  "selector": "div.span5:nth-of-type(2) > ul.list-block > li:nth-of-type(4) > a",
+  "did": "opens cdc.gov/mobile",
+  "truth": "same",
+  "gold": [
+   "Mobile Apps|opens cdc.gov/mobile",
+   "Mobile apps|opens cdc.gov/mobile"
+  ]
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "Pet Crested Geckos – Salmonella Muenchen",
+  "selector": "div.row:nth-of-type(2) > div.span12 > div.news_outbreaks > div.news_outbreaks_data > ul > li:nth-of-type(2) > a",
+  "did": "opens cdc.gov/salmonella/muenchen-05-15",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "FOIA",
+  "selector": "li:nth-of-type(2) > nav > ul.hidden-one > li:nth-of-type(3) > a",
+  "did": "opens cdc.gov/od/foia",
+  "truth": "same",
+  "gold": [
+   "FOIA|opens cdc.gov/od/foia"
+  ]
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "Budget",
+  "selector": "div.span8:nth-of-type(2) > div.rx-row > ul.about_list > li:nth-of-type(7) > a",
+  "did": "opens cdc.gov/fmo/topic/Budget Information",
+  "truth": "same",
+  "gold": [
+   "Budget & Funding|opens cdc.gov/Budget"
+  ]
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "Vital Signs",
+  "selector": "div.span5:nth-of-type(2) > ul.list-block > li:nth-of-type(1) > a",
+  "did": "opens cdc.gov/vitalsigns",
+  "truth": "same",
+  "gold": [
+   "CDC Vital Signs Report|opens cdc.gov/Vitalsigns",
+   "Vital Signs|opens cdc.gov/vitalsigns"
+  ]
+ },
+ {
+  "old": "cdc-2015",
+  "new": "cdc-2019",
+  "name": "En español",
+  "selector": "div.pull-right:nth-of-type(1) > a",
+  "did": "opens cdc.gov/spanish",
+  "truth": "same",
+  "gold": [
+   "Español|opens cdc.gov/spanish",
+   "|opens cdc.gov/spanish"
+  ]
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "Social Security Statement",
+  "selector": "a.c-tile:nth-of-type(8)",
+  "did": "opens faq.ssa.gov/en-us/Topic/article/KA-01741",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "What Day of the Month Do I Get my Social Security Payment?",
+  "selector": "div.bc-gray:nth-of-type(2) > article.pa3 > header > p.fw6 > a.db",
+  "did": "opens blog.ssa.gov/what-day-of-the-month-do-i-get-my-social-security-payment",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "SIGN IN/UP",
+  "selector": "#ssa-signin",
+  "did": "opens ssa.gov/site/signin/en",
+  "truth": "same",
+  "gold": [
+   "Sign in|opens secure.ssa.gov/RIL/SiView.action"
+  ]
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "Check Application or Appeal Status",
+  "selector": "a.c-tile:nth-of-type(3)",
+  "did": "opens ssa.gov/myaccount",
+  "truth": "same",
+  "gold": [
+   "Check application or appeal status|opens ssa.gov/apply/check-application-or-appeal-status"
+  ]
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "Twitter",
+  "selector": "a.bg-twitter",
+  "did": "opens twitter.com/socialsecurity",
+  "truth": "same",
+  "gold": [
+   "Social Security on Twitter|opens twitter.com/socialsecurity"
+  ]
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "Publications",
+  "selector": "a.c-tile:nth-of-type(6)",
+  "did": "opens ssa.gov/pubs",
+  "truth": "same",
+  "gold": [
+   "Publications|opens ssa.gov/pubs"
+  ]
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "Open Government at Social Security",
+  "selector": "a.c-bgi:nth-of-type(3)",
+  "did": "opens ssa.gov/open",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "Explore the benefits you may be due",
+  "selector": "a.c-bgi:nth-of-type(4)",
+  "did": "opens ssa.gov/potentialentitlement",
+  "truth": "same",
+  "gold": [
+   "Check eligibility for benefits|opens ssa.gov/prepare/check-eligibility-for-benefits"
+  ]
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "More Social Media",
+  "selector": "li.dib:nth-of-type(6) > a.bg-black",
+  "did": "opens ssa.gov/socialmedia",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "Retirement",
+  "selector": "div.c-fi-cell:nth-of-type(2) > div.c-fi-grid > div.c-fi-cell:nth-of-type(1) > a.c-fi-link",
+  "did": "opens ssa.gov/benefits/retirement",
+  "truth": "same",
+  "gold": [
+   "Retirement|opens ssa.gov/retirement"
+  ]
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "Follow Us...",
+  "selector": "div.cell:nth-of-type(4) > a.bg-black",
+  "did": "opens ssa.gov/socialmedia",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "ssa-2019",
+  "new": "ssa-2023",
+  "name": "Forms",
+  "selector": "a.c-tile:nth-of-type(5)",
+  "did": "opens ssa.gov/forms",
+  "truth": "same",
+  "gold": [
+   "Forms|opens ssa.gov/forms"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "Enter Search Term(s):",
+  "selector": "#query",
+  "did": "types into field 'query' for search, sent to search.nih.gov/search",
+  "truth": "same",
+  "gold": [
+   "Search the NIH Website|types into field 'query' for search, sent to search.nih.gov/search"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "Search Health Topics",
+  "selector": "#search_healthtopics",
+  "did": "types into field 'terms' for search, sent to health.nih.gov/search_results.aspx",
+  "truth": "same",
+  "gold": [
+   "Search Health Topics|types into field 'query' for search, sent to search.nih.gov/search"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "Search the NIH Guide",
+  "selector": "#search_nihguide",
+  "did": "types into field 'text_curr' for search, sent to grants.nih.gov/grants/guide/search_results.htm",
+  "truth": "same",
+  "gold": [
+   "Search the NIH Guide|types into field 'SearchTerms' for search, sent to grants.nih.gov/funding/SearchGuide/transForm-launch2.cfm"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "Health Information",
+  "selector": "div.minifeatureitem:nth-of-type(2) > h3 > a",
+  "did": "opens health.nih.gov/",
+  "truth": "same",
+  "gold": [
+   "Health Information|opens nih.gov/health-information",
+   "More »|opens nih.gov/health-information"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "NIAID",
+  "selector": "div.rightcol:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(7) > a",
+  "did": "opens niaid.nih.gov/",
+  "truth": "same",
+  "gold": [
+   "NIAID|opens niaid.nih.gov/"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "Jobs at NIH",
+  "selector": "#abouttab > div.megamenu:nth-of-type(2) > div.rightcol:nth-of-type(2) > ul > li:nth-of-type(4) > a.minibadge",
+  "did": "opens jobs.nih.gov/",
+  "truth": "same",
+  "gold": [
+   "Jobs at NIH|opens hr.nih.gov/jobs",
+   "Jobs at NIH|opens jobs.nih.gov/"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "NIH Research Matters",
+  "selector": "#newstab > div.megamenu:nth-of-type(2) > div.rightcol:nth-of-type(2) > ul > li:nth-of-type(2) > a.minibadge",
+  "did": "opens nih.gov/researchmatters",
+  "truth": "same",
+  "gold": [
+   "Learn more »|opens nih.gov/news-events/nih-research-matters",
+   "NIH Research Matters|opens nih.gov/news-events/nih-research-matters"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "Search",
+  "selector": "#footer > ul:nth-of-type(1) > li:nth-of-type(7) > a",
+  "did": "opens search.nih.gov/search/advanced?affiliate=nih",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "A group of smiling people looking up toward the camera.",
+  "selector": "div.minifeatureitem:nth-of-type(8) > div.image:nth-of-type(1) > a",
+  "did": "opens nih.gov/about/impact",
+  "truth": "same",
+  "gold": [
+   "Impact of NIH Research|opens nih.gov/about-nih/what-we-do/impact-nih-research"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "NIH Home",
+  "selector": "#footer > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+  "did": "opens nih.gov/",
+  "truth": "same",
+  "gold": [
+   "Home|opens nih.gov/",
+   "NIH Home|opens nih.gov/",
+   "National Institutes of Health (NIH) - Turning Discovery into Health|opens nih.gov/"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "RePORT",
+  "selector": "#grantstab > div.megamenu:nth-of-type(2) > div.rightcol:nth-of-type(2) > ul > li:nth-of-type(1) > a.minibadge",
+  "did": "opens report.nih.gov/",
+  "truth": "same",
+  "gold": [
+   "RePORT|opens report.nih.gov/"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "A female scientist at work in the lab.",
+  "selector": "div.minifeatureitem:nth-of-type(12) > div.image:nth-of-type(1) > a",
+  "did": "opens nih.gov/science/initiatives.htm",
+  "truth": "same",
+  "gold": [
+   "Medical Research Initiatives|opens nih.gov/research-training/medical-research-initiatives"
+  ]
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "A hand holding a puzzle piece.",
+  "selector": "div.minifeatureitem:nth-of-type(9) > div.image:nth-of-type(1) > a",
+  "did": "opens commonfund.nih.gov/diversity/index",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "nih-2015",
+  "new": "nih-2019",
+  "name": "NIMH",
+  "selector": "ul:nth-of-type(3) > li:nth-of-type(3) > a",
+  "did": "opens nimh.nih.gov/",
+  "truth": "same",
+  "gold": [
+   "NIMH|opens nimh.nih.gov/"
+  ]
+ },
+ {
+  "old": "fda-2019",
+  "new": "fda-2023",
+  "name": "Search",
+  "selector": "#search-btn",
+  "did": "submits search to search.usa.gov/search (get)",
+  "truth": "same",
+  "gold": [
+   "Search|submits search to fda.gov/search (get)"
+  ]
+ },
+ {
+  "old": "fda-2019",
+  "new": "fda-2023",
+  "name": "Enter the terms you wish to search for.",
+  "selector": "#search-query",
+  "did": "types into field 'query' for search, sent to search.usa.gov/search",
+  "truth": "same",
+  "gold": [
+   "Search FDA|types into field 's' for search, sent to fda.gov/search"
+  ]
+ },
+ {
+  "old": "fda-2019",
+  "new": "fda-2023",
+  "name": "Cosmetics",
+  "selector": "article.lcds-card:nth-of-type(7) > h1.lcds-card__title > a",
+  "did": "opens fda.gov/cosmetics",
+  "truth": "same",
+  "gold": [
+   "Cosmetics|opens fda.gov/cosmetics"
+  ]
+ },
+ {
+  "old": "fda-2019",
+  "new": "fda-2023",
+  "name": "Medical Devices",
+  "selector": "div.field--item:nth-of-type(2) > section.lcds-card-deck--teaser > div.lcds-card-deck__body > article.lcds-card:nth-of-type(3) > h1.lcds-card__title > a",
+  "did": "opens fda.gov/medical-devices",
+  "truth": "same",
+  "gold": [
+   "Medical Devices|opens fda.gov/medical-devices"
+  ]
+ },
+ {
+  "old": "fda-2019",
+  "new": "fda-2023",
+  "name": "Warning Letters",
+  "selector": "div.field--item:nth-of-type(10) > section.lcds-card-deck--teaser > div.lcds-card-deck__body > article.lcds-card:nth-of-type(3) > h1.lcds-card__title > a",
+  "did": "opens fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
+  "truth": "same",
+  "gold": [
+   "Warning Letters|opens fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters"
+  ]
+ },
+ {
+  "old": "fda-2019",
+  "new": "fda-2023",
+  "name": "Testing for Biotin Interference in In Vitro Diagnostic Devices",
+  "selector": "div.field--item:nth-of-type(8) > div.paragraph > section.lcds-card-deck > div.field > div.views-element-container > div.view > div.view-content:nth-of-type(2) > div.lcds-card-deck__body > article.lcds-card:nth-of-type(3) > h1.lcds-card__title > a",
+  "did": "opens fda.gov/regulatory-information/search-fda-guidance-documents/testing-biotin-interference-vitro-diagnostic-devices",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "Go",
+  "selector": "input[name=\"submit\"]",
+  "did": "submits a form to epa.gov/cgi-bin/redirect.pl (post)",
+  "truth": "same",
+  "gold": [
+   "Go|submits a form to www3.epa.gov/cgi-bin/redirect.pl (post)"
+  ]
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "go",
+  "selector": "input[name=\"GO\"]",
+  "did": "submits a form to epa.gov/myenv/myenview2.find (get)",
+  "truth": "same",
+  "gold": [
+   "Go|submits a form to www3.epa.gov/myem/envmap/myenv.find.html (get)"
+  ]
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "Search",
+  "selector": "#searchbutton",
+  "did": "submits search to nlquery.epa.gov/epasearch/epasearch (get)",
+  "truth": "same",
+  "gold": [
+   "Search|submits search to search.epa.gov/epasearch (get)"
+  ]
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "Menu",
+  "selector": "#Menudropdown > li.dropdown > a.dropdown-toggle",
+  "did": "opens www2.epa.gov/home/az-index",
+  "truth": "same",
+  "gold": [
+   "A-Z Index|opens epa.gov/environmental-topics/z-index",
+   "A-Z index|opens epa.gov/environmental-topics/z-index"
+  ]
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "Wexford Labs of Kirkwood, MO Recognized for Safer Choice",
+  "selector": "#News > ul > li:nth-of-type(1) > a",
+  "did": "opens yosemite.epa.gov/opa/admpress.nsf/d0cf6618525a9efb85257359003fb69d/19167a706b9ff67e85257e6000717efa!OpenDocument",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "Using electrofishing gear to collect fish, Wheeling, WV. Photo Copyright Eric Vance.",
+  "selector": "#feature > div:nth-of-type(1) > a",
+  "did": "opens epa.gov/epahome/images/galleryCleanWater/800/bioassessment_077-l.jpg",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "Radon",
+  "selector": "#topics > li:nth-of-type(4) > a",
+  "did": "opens epa.gov/radon",
+  "truth": "same",
+  "gold": [
+   "Radon|opens epa.gov/radon"
+  ]
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "Learn more.",
+  "selector": "#simplesmall > p > a",
+  "did": "opens www2.epa.gov/cleanwaterrule",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "Learn more",
+  "selector": "#caption3 > p:nth-of-type(2) > a:nth-of-type(2)",
+  "did": "opens www2.epa.gov/communities",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "Learn about the awards",
+  "selector": "li.dropdown:nth-of-type(4) > div.carousel-caption > p:nth-of-type(2) > a:nth-of-type(1)",
+  "did": "opens www2.epa.gov/saferchoice/safer-choice-partner-year-awards",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "flickr",
+  "selector": "#socmed2 > li:nth-of-type(5) > a",
+  "did": "opens flickr.com/usepagov",
+  "truth": "same",
+  "gold": [
+   "EPA's Flickr|opens flickr.com/photos/usepagov"
+  ]
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "한국어",
+  "selector": "#korean > a",
+  "did": "opens www2.epa.gov/languages/korean",
+  "truth": "same",
+  "gold": [
+   "한국어|opens epa.gov/languages/korean"
+  ]
+ },
+ {
+  "old": "epa-2015",
+  "new": "epa-2019",
+  "name": "all social media",
+  "selector": "li.allsm:nth-of-type(7) > a",
+  "did": "opens www2.epa.gov/aboutepa/social-media",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "BLS Subscribe Submit",
+  "selector": "#dol-bar-subscribe",
+  "did": "submits a form to subscriptions.bls.gov/accounts/USDOLBLS/subscriber/qualify (get)",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "go button",
+  "selector": "form:nth-of-type(2) > input",
+  "did": "submits a form to bls.gov/regions/news-release-finder.htm (get)",
+  "truth": "same",
+  "gold": [
+   "GO|submits a form to bls.gov/regions/news-release-finder.htm (get)"
+  ]
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "Historical News Release Tables",
+  "selector": "#submenu-data > ul:nth-of-type(2) > li:nth-of-type(3) > a",
+  "did": "opens bls.gov/data",
+  "truth": "same",
+  "gold": [
+   "Historical News Release Tables|opens bls.gov/data"
+  ]
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "BLS publishes experimental state-level labor productivity measures",
+  "selector": "div.slideshow-item:nth-of-type(2) > p > span > a.read-more-link",
+  "did": "opens bls.gov/opub/mlr/2019/article/bls-publishes-experimental-state-level-labor-productivity-measures.htm",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "Southwest Information Office",
+  "selector": "ul:nth-of-type(3) > li:nth-of-type(18) > a",
+  "did": "opens bls.gov/regions/southwest",
+  "truth": "same",
+  "gold": [
+   "Southwest (Dallas) Information Office|opens bls.gov/regions/southwest",
+   "dallas|opens bls.gov/regions/southwest"
+  ]
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "American Time Use Survey",
+  "selector": "li:nth-of-type(24) > a",
+  "did": "opens bls.gov/tus",
+  "truth": "same",
+  "gold": [
+   "How Americans Spend Time Survey|opens bls.gov/tus"
+  ]
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "Benefits.gov website",
+  "selector": "ul:nth-of-type(5) > li:nth-of-type(6) > a",
+  "did": "opens benefits.gov/",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "Media",
+  "selector": "div.grid-box:nth-of-type(2) > ul.grid-links > li:nth-of-type(4) > a",
+  "did": "opens bls.gov/newsroom/home.htm",
+  "truth": "same",
+  "gold": [
+   "Media|opens bls.gov/audience/media.htm"
+  ]
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "Economist or Economic Analyst",
+  "selector": "#submenu-home > ul:nth-of-type(2) > li:nth-of-type(5) > a",
+  "did": "opens bls.gov/audience/economists.htm",
+  "truth": "same",
+  "gold": [
+   "Economists or Economic Analyst|opens bls.gov/audience/economists.htm"
+  ]
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "Response Rates",
+  "selector": "#submenu-home > ul:nth-of-type(3) > li:nth-of-type(6) > a",
+  "did": "opens bls.gov/osmr/response-rates/home.htm",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "Business Costs",
+  "selector": "#grid-col1 > div.grid-box:nth-of-type(3) > ul.grid-links > li:nth-of-type(5) > a",
+  "did": "opens bls.gov/bls/business.htm",
+  "truth": "same",
+  "gold": [
+   "Statistics on Business Costs|opens bls.gov/bls/business.htm"
+  ]
+ },
+ {
+  "old": "bls-2019",
+  "new": "bls-2023",
+  "name": "Statistics by Occupation",
+  "selector": "#submenu-home > ul:nth-of-type(1) > li:nth-of-type(13) > a",
+  "did": "opens bls.gov/bls/occupation.htm",
+  "truth": "same",
+  "gold": [
+   "Statistics by Occupations|opens bls.gov/bls/occupation.htm"
+  ]
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "Click to look up weather forecast by City, State",
+  "selector": "#wxsubmit",
+  "did": "submits a form to forecast.weather.gov/zipcity.php (post)",
+  "truth": "same",
+  "gold": [
+   "GO|submits a form to noaa.gov/ (post)"
+  ]
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "Search Criteria",
+  "selector": "#query-field",
+  "did": "types into field 'query' for search, sent to search.noaa.gov/search",
+  "truth": "same",
+  "gold": [
+   "Enter Search Terms|types into field 'query' for search, sent to search.usa.gov/search"
+  ]
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "Click to Search NOAA.gov",
+  "selector": "#searchsubmit",
+  "did": "submits search to search.noaa.gov/search (get)",
+  "truth": "same",
+  "gold": [
+   "Search|submits search to search.usa.gov/search (get)"
+  ]
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "Weather-Ready Nation",
+  "selector": "#leftNavLast > a",
+  "did": "opens nws.noaa.gov/com/weatherreadynation",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "NOAA In Your State",
+  "selector": "#leftNavYourState > a",
+  "did": "opens legislative.noaa.gov/NIYS",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "Explore Oceans",
+  "selector": "#exploreOceans > a",
+  "did": "opens noaa.gov/ocean.html",
+  "truth": "same",
+  "gold": [
+   "Oceans & Coasts|opens noaa.gov/oceans-coasts"
+  ]
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "NOAA on YouTube",
+  "selector": "#socialmediaItems > li:nth-of-type(3) > a",
+  "did": "opens youtube.com/usnoaagov",
+  "truth": "same",
+  "gold": [
+   "NOAA on YouTube|opens youtube.com/usnoaagov"
+  ]
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "Staff Directory",
+  "selector": "#midNavLocator > a",
+  "did": "opens nsd.rdc.noaa.gov/",
+  "truth": "same",
+  "gold": [
+   "Staff Directory|opens nsd.rdc.noaa.gov/nsd"
+  ]
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "Emergency Information for NOAA Employees",
+  "selector": "#leftNavEmergency > a",
+  "did": "opens homelandsecurity.noaa.gov/",
+  "truth": "same",
+  "gold": [
+   "Employee Check-In|opens homelandsecurity.noaa.gov/"
+  ]
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "USA.gov",
+  "selector": "#footer > a:nth-of-type(6)",
+  "did": "opens usa.gov/",
+  "truth": "same",
+  "gold": [
+   "USA.gov|opens usa.gov/"
+  ]
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "Explore Charting",
+  "selector": "#exploreCharting > a",
+  "did": "opens noaa.gov/charts.html",
+  "truth": "same",
+  "gold": [
+   "Charting|opens noaa.gov/charting"
+  ]
+ },
+ {
+  "old": "noaa-2015",
+  "new": "noaa-2019",
+  "name": "NOAA on Twitter",
+  "selector": "#socialmediaItems > li:nth-of-type(1) > a",
+  "did": "opens twitter.com/",
+  "truth": "same",
+  "gold": [
+   "Share to Twitter|opens twitter.com/NOAA"
+  ]
+ },
+ {
+  "old": "uspto-2019",
+  "new": "uspto-2023",
+  "name": "Search",
+  "selector": "span.input-group-btn > button.btn",
+  "did": "submits search to search.usa.gov/search (get)",
+  "truth": "same",
+  "gold": [
+   "Search|submits search to search.uspto.gov/search (get)"
+  ]
+ },
+ {
+  "old": "uspto-2019",
+  "new": "uspto-2023",
+  "name": "Search final decisions",
+  "selector": "li.menu-item:nth-of-type(7) > ul.menu > li.menu-item:nth-of-type(4) > ul.menu > li.menu-item:nth-of-type(4) > a",
+  "did": "opens e-foia.uspto.gov/Foia/PTABReadingRoom.jsp",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "uspto-2019",
+  "new": "uspto-2023",
+  "name": "Help by topic",
+  "selector": "li.menu-item:nth-of-type(5) > ul.menu > li.menu-item:nth-of-type(3) > a.disableLink",
+  "did": "opens uspto.gov/learning-resources",
+  "truth": "same",
+  "gold": [
+   "Help by topic|opens uspto.gov/learning-resources",
+   "Learning & Resources|opens uspto.gov/learning-resources",
+   "Learning and Resources|opens uspto.gov/learning-resources",
+   "More Learning and Resources|opens uspto.gov/learning-resources",
+   "More tools & links|opens uspto.gov/learning-resources",
+   "Resources by audience|opens uspto.gov/learning-resources",
+   "Services & publications|opens uspto.gov/learning-resources",
+   "Tools & links|opens uspto.gov/learning-resources"
+  ]
+ },
+ {
+  "old": "uspto-2019",
+  "new": "uspto-2023",
+  "name": "IP programs and awards",
+  "selector": "li.menu-item:nth-of-type(5) > ul.menu > li.menu-item:nth-of-type(5) > ul.menu > li.menu-item:nth-of-type(7) > a",
+  "did": "opens uspto.gov/learning-and-resources/ip-programs-and-awards",
+  "truth": "same",
+  "gold": [
+   "IP Programs and Awards|opens uspto.gov/learning-and-resources/ip-programs-and-awards",
+   "IP programs and awards|opens uspto.gov/learning-and-resources/ip-programs-and-awards"
+  ]
+ },
+ {
+  "old": "uspto-2019",
+  "new": "uspto-2023",
+  "name": "Trademark basics >",
+  "selector": "div.teaser-items:nth-of-type(2) > div.teaser-title:nth-of-type(2) > a",
+  "did": "opens uspto.gov/trademarks-getting-started/trademark-basics",
+  "truth": "same",
+  "gold": [
+   "Trademark basics|opens uspto.gov/trademarks/basics"
+  ]
+ },
+ {
+  "old": "uspto-2019",
+  "new": "uspto-2023",
+  "name": "Responding to Office actions",
+  "selector": "li.menu-item:nth-of-type(1) > ul.menu > li.menu-item:nth-of-type(3) > ul.menu > li.menu-item:nth-of-type(6) > a",
+  "did": "opens uspto.gov/patents-maintaining-patent/responding-office-actions",
+  "truth": "same",
+  "gold": [
+   "Responding to Office actions|opens uspto.gov/patents/maintain/responding-office-actions"
+  ]
+ },
+ {
+  "old": "uspto-2019",
+  "new": "uspto-2023",
+  "name": "Trademark Timelines",
+  "selector": "li.menu-item:nth-of-type(2) > ul.menu > li.menu-item:nth-of-type(5) > ul.menu > li.menu-item:nth-of-type(9) > a",
+  "did": "opens uspto.gov/trademark/trademark-timelines/trademark-application-and-post-registration-process-timelines",
+  "truth": "same",
+  "gold": [
+   "Trademark Timelines|opens uspto.gov/trademarks/trademark-timelines/trademark-application-and-post-registration-process-timelines"
+  ]
+ },
+ {
+  "old": "uspto-2019",
+  "new": "uspto-2023",
+  "name": "Events",
+  "selector": "li.menu-item:nth-of-type(5) > ul.menu > li.menu-item:nth-of-type(5) > ul.menu > li.menu-item:nth-of-type(3) > a",
+  "did": "opens uspto.gov/about-us/events",
+  "truth": "same",
+  "gold": [
+   "64 upcoming events.|opens uspto.gov/about-us/events",
+   "Events|opens uspto.gov/about-us/events",
+   "Training and education events|opens uspto.gov/about-us/events"
+  ]
+ },
+ {
+  "old": "uspto-2019",
+  "new": "uspto-2023",
+  "name": "Governmental affairs",
+  "selector": "li.menu-item:nth-of-type(3) > ul.menu > li.menu-item:nth-of-type(2) > ul.menu > li.menu-item:nth-of-type(7) > a",
+  "did": "opens uspto.gov/about-us/organizational-offices/office-commissioner-patents/office-deputy-commissioner-international",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "uspto-2019",
+  "new": "uspto-2023",
+  "name": "Transferring ownership",
+  "selector": "li.dropdown:nth-of-type(2) > div.dropdown-menu > div.dropdown-col:nth-of-type(3) > ul > li:nth-of-type(6) > a",
+  "did": "opens uspto.gov/trademark/trademark-assignments-change-search-ownership",
+  "truth": "same",
+  "gold": [
+   "Transferring Ownership / Assignments|opens uspto.gov/trademarks/trademark-assignments-change-search-ownership",
+   "Transferring ownership|opens uspto.gov/trademarks/trademark-assignments-change-search-ownership"
+  ]
+ },
+ {
+  "old": "ed-2015",
+  "new": "ed-2019",
+  "name": "Search for:",
+  "selector": "#query",
+  "did": "types into field 'query' for search, sent to findit.ed.gov/search",
+  "truth": "same",
+  "gold": [
+   "Search for:|types into field 'query' for search, sent to search.usa.gov/search"
+  ]
+ },
+ {
+  "old": "ed-2015",
+  "new": "ed-2019",
+  "name": "Duncan Inspired Again During Second Visit to School Impacted by Hurricane",
+  "selector": "div.views-row:nth-of-type(1) > div.views-field:nth-of-type(2) > span.field-content > a.text-100-normal",
+  "did": "opens ed.gov/blog/2015/06/duncan-inspired-again-during-second-visit-to-school-impacted-by-hurricane",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "ed-2015",
+  "new": "ed-2019",
+  "name": "More >",
+  "selector": "div.more:nth-of-type(2) > a",
+  "did": "opens www2.ed.gov/about/overview/focus/social-media.html",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "ed-2015",
+  "new": "ed-2019",
+  "name": "Twitter Twitter",
+  "selector": "div.col-xs-6:nth-of-type(1) > div.item:nth-of-type(2) > a",
+  "did": "opens twitter.com/usedgov",
+  "truth": "same",
+  "gold": [
+   "Twitter|opens twitter.com/usedgov"
+  ]
+ },
+ {
+  "old": "sec-2019",
+  "new": "sec-2023",
+  "name": "Office of Compliance Inspections and Examinations",
+  "selector": "li:nth-of-type(2) > ul > li:nth-of-type(7) > a",
+  "did": "opens sec.gov/about/offices/ocie.shtml",
+  "truth": "same",
+  "gold": [
+   "Examinations|opens sec.gov/exams"
+  ]
+ },
+ {
+  "old": "sec-2019",
+  "new": "sec-2023",
+  "name": "Rulemaking Index",
+  "selector": "#main-menu > li:nth-of-type(4) > ul > li:nth-of-type(1) > a",
+  "did": "opens sec.gov/rules/rulemaking-index.shtml",
+  "truth": "same",
+  "gold": [
+   "Rulemaking Index|opens sec.gov/page/regulation"
+  ]
+ },
+ {
+  "old": "sec-2019",
+  "new": "sec-2023",
+  "name": "New Smaller Fund Outreach Effort Seeks to Promote Choice for Main Street Investors",
+  "selector": "div.sec-stories-col:nth-of-type(2) > div.views-field:nth-of-type(2) > div.field-content > a",
+  "did": "opens sec.gov/new-smaller-fund-outreach-effort-seeks-to-promote-choice-for-main-street-investors",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "sec-2019",
+  "new": "sec-2023",
+  "name": "i Credit Rating Agencies",
+  "selector": "div.block-region-section-5-right > div.block > div.body > div.button-box:nth-of-type(1) > a",
+  "did": "opens sec.gov/ocr/reportspubs/annual-reports/2018-annual-report-on-nrsros.pdf",
+  "truth": "same",
+  "gold": [
+   "Credit Rating Agencies|opens sec.gov/files/2022-ocr-staff-report.pdf"
+  ]
+ },
+ {
+  "old": "sec-2019",
+  "new": "sec-2023",
+  "name": "Trading Suspensions",
+  "selector": "#main-menu > li:nth-of-type(3) > ul > li:nth-of-type(5) > a",
+  "did": "opens sec.gov/litigation/suspensions.shtml",
+  "truth": "same",
+  "gold": [
+   "Trading Suspensions|opens sec.gov/litigation/suspensions.shtml"
+  ]
+ },
+ {
+  "old": "sec-2019",
+  "new": "sec-2023",
+  "name": "What We Do",
+  "selector": "#main-menu > li:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+  "did": "opens sec.gov/Article/whatwedo.html",
+  "truth": "same",
+  "gold": [
+   "What We Do|opens sec.gov/about/what-we-do"
+  ]
+ },
+ {
+  "old": "sec-2019",
+  "new": "sec-2023",
+  "name": "More Administrative Releases",
+  "selector": "div.block:nth-of-type(2) > div.more-link > a",
+  "did": "opens sec.gov/litigation/admin.shtml",
+  "truth": "same",
+  "gold": [
+   "Administrative Proceedings|opens sec.gov/litigation/admin.shtml",
+   "More Administrative Releases|opens sec.gov/litigation/admin.shtml"
+  ]
+ },
+ {
+  "old": "sec-2019",
+  "new": "sec-2023",
+  "name": "Industrial and Commercial Bank of China Financial Services LLC",
+  "selector": "div.block:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+  "did": "opens sec.gov/litigation/admin/2019/33-10647.pdf",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "sec-2019",
+  "new": "sec-2023",
+  "name": "Office of the Whistleblower",
+  "selector": "div.views-element-container:nth-of-type(3) > div > div.featured-content > div.views-row:nth-of-type(1) > div.views-field:nth-of-type(2) > h4.field-content > a",
+  "did": "opens sec.gov/whistleblower",
+  "truth": "same",
+  "gold": [
+   "Office of the Whistleblower|opens sec.gov/whistleblower",
+   "Whistleblower Protection|opens sec.gov/whistleblower",
+   "Whistleblower graphic|opens sec.gov/whistleblower"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "GO",
+  "selector": "#go",
+  "did": "submits search to search.archives.gov/query.html (get)",
+  "truth": "same",
+  "gold": [
+   "Search|submits search to search.archives.gov/search (get)"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "Search",
+  "selector": "#qt",
+  "did": "types into field 'qt' for search, sent to search.archives.gov/query.html",
+  "truth": "same",
+  "gold": [
+   "Search Archives.gov|types into field 'query' for search, sent to search.archives.gov/search"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "Go to YouTube YouTube",
+  "selector": "div.menu:nth-of-type(1) > ul > li:nth-of-type(6) > a",
+  "did": "opens archives.gov/social-media/youtube.html",
+  "truth": "same",
+  "gold": [
+   "YouTube|opens archives.gov/social-media/youtube"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "All research rooms will be closed on July 3 and 4 for the Independence Day...",
+  "selector": "div.newsTicker > ul > li:nth-of-type(1) > a",
+  "did": "opens archives.gov/news",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "View Online Exhibits",
+  "selector": "div.menu:nth-of-type(2) > div:nth-of-type(4) > ul:nth-of-type(1) > li:nth-of-type(4) > a",
+  "did": "opens archives.gov/exhibits",
+  "truth": "same",
+  "gold": [
+   "View Online Exhibits|opens archives.gov/exhibits"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "Prologue Magazine",
+  "selector": "div:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+  "did": "opens archives.gov/publications/prologue",
+  "truth": "same",
+  "gold": [
+   "Prologue Magazine|opens archives.gov/publications/prologue"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "The National Archives Foundation is offering a free trip to Washington for July 4th.",
+  "selector": "div.newsTicker > ul > li:nth-of-type(3) > a",
+  "did": "opens archivesjuly4.org/giveaway/win-a-trip",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "Shop Online",
+  "selector": "a.shop:nth-of-type(5)",
+  "did": "opens archives.gov/shop",
+  "truth": "same",
+  "gold": [
+   "Visit the National Archives Store|opens nationalarchivesstore.org/?utm_campaign=2019eStore&utm_content=organic&utm_medium=website&utm_source=nara"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "Preservation",
+  "selector": "div.menu:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(5) > a",
+  "did": "opens archives.gov/preservation",
+  "truth": "same",
+  "gold": [
+   "Preservation|opens archives.gov/preservation"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "Office of the Inspector General",
+  "selector": "div:nth-of-type(3) > ul:nth-of-type(1) > li:nth-of-type(3) > a",
+  "did": "opens archives.gov/oig",
+  "truth": "same",
+  "gold": [
+   "Office of the Inspector General|opens archives.gov/oig"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "Center for Legislative Archives",
+  "selector": "div:nth-of-type(3) > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+  "did": "opens archives.gov/legislative/cla",
+  "truth": "same",
+  "gold": [
+   "Center for Legislative Archives|opens archives.gov/legislative"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "Federal Employees",
+  "selector": "div.menu:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(2) > a",
+  "did": "opens archives.gov/fed-employees",
+  "truth": "same",
+  "gold": [
+   "Federal Employees|opens archives.gov/fed-employees"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "Skip Navigation",
+  "selector": "p.hidden > a",
+  "did": "opens archives.gov#content",
+  "truth": "same",
+  "gold": [
+   "Skip to main content|opens archives.gov#main-col"
+  ]
+ },
+ {
+  "old": "archives-2015",
+  "new": "archives-2019",
+  "name": "Go to Twitter Twitter",
+  "selector": "div.menu:nth-of-type(1) > ul > li:nth-of-type(5) > a",
+  "did": "opens archives.gov/social-media/twitter.html",
+  "truth": "same",
+  "gold": [
+   "Twitter|opens archives.gov/social-media/twitter"
+  ]
+ },
+ {
+  "old": "usda-2019",
+  "new": "usda-2023",
+  "name": "USDA Constant Contact",
+  "selector": "a.usa-link-constant-contact:nth-of-type(3)",
+  "did": "opens visitor.r20.constantcontact.com/manage/optin?v=001Sk_8Aa13394xonLLUknSR_CtAy6sVkj7-WTntErj4YHitEGv_xZXTgEreyr8MdkMKJ6cnoDLHPraoNtEuHeVpYuA7EHtjdGdcHtASf8lweU=",
+  "truth": "same",
+  "gold": [
+   "Subscribe|opens visitor.r20.constantcontact.com/manage/optin?v=001Sk_8Aa13394xonLLUknSR_CtAy6sVkj7-WTntErj4YHitEGv_xZXTgEreyr8MdkMKJ6cnoDLHPraoNtEuHeVpYuA7EHtjdGdcHtASf8lweU=",
+   "USDA Constant Contact|opens visitor.r20.constantcontact.com/manage/optin?v=001Sk_8Aa13394xonLLUknSR_CtAy6sVkj7-WTntErj4YHitEGv_xZXTgEreyr8MdkMKJ6cnoDLHPraoNtEuHeVpYuA7EHtjdGdcHtASf8lweU="
+  ]
+ },
+ {
+  "old": "usda-2019",
+  "new": "usda-2023",
+  "name": "FOIA",
+  "selector": "li.usda-footer-navigation-link:nth-of-type(10) > a",
+  "did": "opens dm.usda.gov/foia",
+  "truth": "same",
+  "gold": [
+   "FOIA|opens usda.gov/ogc/office-information-affairs/foia-division"
+  ]
+ },
+ {
+  "old": "usda-2019",
+  "new": "usda-2023",
+  "name": "Farming Overview",
+  "selector": "ul.usda-nav-submenu > li:nth-of-type(9) > a",
+  "did": "opens usda.gov/topics/farming",
+  "truth": "same",
+  "gold": [
+   "Farming|opens usda.gov/topics/farming"
+  ]
+ },
+ {
+  "old": "usda-2019",
+  "new": "usda-2023",
+  "name": "Media",
+  "selector": "#side-nav-4 > ul.usda-nav-submenu > li.usda-nav-overview:nth-of-type(1) > a",
+  "did": "opens usda.gov/media",
+  "truth": "same",
+  "gold": [
+   "Media|opens usda.gov/media"
+  ]
+ },
+ {
+  "old": "usda-2019",
+  "new": "usda-2023",
+  "name": "Accessibility Statement",
+  "selector": "li.usda-footer-navigation-link:nth-of-type(11) > a",
+  "did": "opens usda.gov/accessibility-statement",
+  "truth": "same",
+  "gold": [
+   "Accessibility Statement|opens usda.gov/accessibility-statement"
+  ]
+ },
+ {
+  "old": "usda-2019",
+  "new": "usda-2023",
+  "name": "Umqua National Forest",
+  "selector": "div.usa-grid:nth-of-type(2) > div.usa-width-one-half:nth-of-type(2) > div.usda-latest-image:nth-of-type(1) > a",
+  "did": "opens usda.gov/media/blog/2019/06/13/new-research-confirms-todays-wildfires-moderate-future-fires",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "usda-2019",
+  "new": "usda-2023",
+  "name": "Reorganizing USDA",
+  "selector": "#side-nav-3 > ul.usda-nav-submenu > li:nth-of-type(7) > a",
+  "did": "opens usda.gov/our-agency/reorganizing-usda",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Find it in DOL",
+  "selector": "input[name=\"query\"]",
+  "did": "types into field 'query' for search, sent to search.usa.gov/search",
+  "truth": "same",
+  "gold": [
+   "Search|types into field 'query' for search, sent to search.usa.gov/search"
+  ]
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Search DOL",
+  "selector": "input.usagov-submit:nth-of-type(2)",
+  "did": "submits search to search.usa.gov/search (get)",
+  "truth": "same",
+  "gold": [
+   "Click to Search|submits search to search.usa.gov/search (get)"
+  ]
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Lead on Leave",
+  "selector": "div.module:nth-of-type(1) > a",
+  "did": "opens blog.dol.gov/2015/06/15/travel-diary-worker-safety-and-health-is-a-global-issue",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Affordable Care Act",
+  "selector": "div.large-3:nth-of-type(4) > ul > li:nth-of-type(2) > a",
+  "did": "opens dol.gov/cgi-bin/leave-dol.asp?exitTitle=www.healthcare.gov&exiturl=https://www.healthcare.gov&fedpage=yes",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Leave Benefits",
+  "selector": "div.large-3:nth-of-type(1) > div.module > ul.bulleted-list > li:nth-of-type(3) > a",
+  "did": "opens dol.gov/dol/topic/benefits-leave",
+  "truth": "same",
+  "gold": [
+   "Leave Benefits|opens dol.gov/general/topic/benefits-leave"
+  ]
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Newsroom home",
+  "selector": "ul.list2 > li:nth-of-type(1) > a",
+  "did": "opens dol.gov/dol/media",
+  "truth": "same",
+  "gold": [
+   "Newsroom|opens dol.gov/newsroom",
+   "News|opens dol.gov/newsroom"
+  ]
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "More Numbers",
+  "selector": "div.large-3:nth-of-type(2) > h3.more > a",
+  "did": "opens bls.gov/",
+  "truth": "same",
+  "gold": [
+   "Bureau of Labor Statistics (BLS)|opens bls.gov/"
+  ]
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Skip to Main Content",
+  "selector": "div.hide:nth-of-type(1) > a",
+  "did": "opens dol.gov#maincontent",
+  "truth": "same",
+  "gold": [
+   "Skip to main content|opens dol.gov#main-content"
+  ]
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Contact Us",
+  "selector": "div.large-3:nth-of-type(3) > ul > li:nth-of-type(6) > a",
+  "did": "opens dol.gov/dol/contact",
+  "truth": "same",
+  "gold": [
+   "Contact Us|opens dol.gov/general/contact"
+  ]
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Chief Evaluation Office (CEO)",
+  "selector": "div.col_3:nth-of-type(2) > ul > li:nth-of-type(7) > a",
+  "did": "opens dol.gov/asp/evaluation",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Minimum Wage",
+  "selector": "ul.bulleted-list > li:nth-of-type(6) > a",
+  "did": "opens dol.gov/dol/topic/wages/minimumwage.htm",
+  "truth": "same",
+  "gold": [
+   "Minimum Wage|opens dol.gov/general/topic/wages/minimumwage"
+  ]
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Español",
+  "selector": "div.col_5:nth-of-type(1) > ul > li:nth-of-type(12) > a",
+  "did": "opens dol.gov/dol/topic/Spanish-speakingTopic.htm",
+  "truth": "same",
+  "gold": [
+   "Español|opens dol.gov/general/topic/spanish-speakingtopic",
+   "Recursos en Español|opens dol.gov/general/topic/spanish-speakingtopic",
+   "Spanish Language Resources|opens dol.gov/general/topic/spanish-speakingtopic"
+  ]
+ },
+ {
+  "old": "dol-2015",
+  "new": "dol-2019",
+  "name": "Workers' Compensation",
+  "selector": "ul.list-xgap > li:nth-of-type(11) > a",
+  "did": "opens dol.gov/dol/topic/workcomp",
+  "truth": "same",
+  "gold": [
+   "Workers' Compensation|opens dol.gov/general/topic/workcomp"
+  ]
+ },
+ {
+  "old": "ons-2019",
+  "new": "ons-2023",
+  "name": "More info",
+  "selector": "div.col:nth-of-type(9) > dl.box__content > dd.margin-left-sm--1 > a.js--hide",
+  "did": "opens ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop",
+  "truth": "same",
+  "gold": [
+   "Data for UK population|opens ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop"
+  ]
+ },
+ {
+  "old": "ons-2019",
+  "new": "ons-2023",
+  "name": "G",
+  "selector": "li.a-z-list-item:nth-of-type(7) > a",
+  "did": "opens ons.gov.uk/atoz?az=g",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "ons-2019",
+  "new": "ons-2023",
+  "name": "I",
+  "selector": "li.a-z-list-item:nth-of-type(9) > a",
+  "did": "opens ons.gov.uk/atoz?az=i",
+  "truth": "gone",
+  "gold": []
+ },
+ {
+  "old": "ons-2019",
+  "new": "ons-2023",
+  "name": "K",
+  "selector": "li.a-z-list-item:nth-of-type(11) > a",
+  "did": "opens ons.gov.uk/atoz?az=k",
+  "truth": "gone",
+  "gold": []
+ }
+]

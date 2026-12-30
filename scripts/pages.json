@@ -1,0 +1,183 @@
+{
+ "note": "Development sites were used to write and tune the rules. Test sites were not looked at until the rules were frozen.",
+ "dev": {
+  "usagov": {
+   "url": "https://www.usa.gov/",
+   "dates": [
+    "20150615",
+    "20190615",
+    "20230615"
+   ]
+  },
+  "irs": {
+   "url": "https://www.irs.gov/",
+   "dates": [
+    "20150615",
+    "20190615",
+    "20230615"
+   ]
+  },
+  "nps": {
+   "url": "https://www.nps.gov/index.htm",
+   "dates": [
+    "20150615",
+    "20190615",
+    "20230615"
+   ]
+  },
+  "govuk": {
+   "url": "https://www.gov.uk/",
+   "dates": [
+    "20150615",
+    "20190615",
+    "20230615"
+   ]
+  },
+  "energy": {
+   "url": "https://www.energy.gov/",
+   "dates": [
+    "20150615",
+    "20190615",
+    "20230615"
+   ]
+  },
+  "medlineplus": {
+   "url": "https://medlineplus.gov/",
+   "dates": [
+    "20150615",
+    "20190615",
+    "20230615"
+   ]
+  },
+  "weather": {
+   "url": "https://www.weather.gov/",
+   "dates": [
+    "20150615",
+    "20190615",
+    "20230615"
+   ]
+  },
+  "loc": {
+   "url": "https://www.loc.gov/",
+   "dates": [
+    "20150615",
+    "20190615",
+    "20230615"
+   ]
+  }
+ },
+ "test": {
+  "nasa": {
+   "url": "https://www.nasa.gov/",
+   "dates": [
+    "20150615",
+    "20190615"
+   ]
+  },
+  "census": {
+   "url": "https://www.census.gov/",
+   "dates": [
+    "20190615",
+    "20230615"
+   ]
+  },
+  "cdc": {
+   "url": "https://www.cdc.gov/",
+   "dates": [
+    "20150615",
+    "20190615"
+   ]
+  },
+  "ssa": {
+   "url": "https://www.ssa.gov/",
+   "dates": [
+    "20190615",
+    "20230615"
+   ]
+  },
+  "nih": {
+   "url": "https://www.nih.gov/",
+   "dates": [
+    "20150615",
+    "20190615"
+   ]
+  },
+  "fda": {
+   "url": "https://www.fda.gov/",
+   "dates": [
+    "20190615",
+    "20230615"
+   ]
+  },
+  "epa": {
+   "url": "https://www.epa.gov/",
+   "dates": [
+    "20150615",
+    "20190615"
+   ]
+  },
+  "bls": {
+   "url": "https://www.bls.gov/",
+   "dates": [
+    "20190615",
+    "20230615"
+   ]
+  },
+  "noaa": {
+   "url": "https://www.noaa.gov/",
+   "dates": [
+    "20150615",
+    "20190615"
+   ]
+  },
+  "uspto": {
+   "url": "https://www.uspto.gov/",
+   "dates": [
+    "20190615",
+    "20230615"
+   ]
+  },
+  "ed": {
+   "url": "https://www.ed.gov/",
+   "dates": [
+    "20150615",
+    "20190615"
+   ]
+  },
+  "sec": {
+   "url": "https://www.sec.gov/",
+   "dates": [
+    "20190615",
+    "20230615"
+   ]
+  },
+  "archives": {
+   "url": "https://www.archives.gov/",
+   "dates": [
+    "20150615",
+    "20190615"
+   ]
+  },
+  "usda": {
+   "url": "https://www.usda.gov/",
+   "dates": [
+    "20190615",
+    "20230615"
+   ]
+  },
+  "dol": {
+   "url": "https://www.dol.gov/",
+   "dates": [
+    "20150615",
+    "20190615"
+   ]
+  },
+  "ons": {
+   "url": "https://www.ons.gov.uk/",
+   "dates": [
+    "20190615",
+    "20230615"
+   ]
+  }
+ }
+}

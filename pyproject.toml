@@ -1,0 +1,25 @@
+[project]
+name = "selectormend"
+version = "0.1.0"
+description = "Tells a broken UI check from a broken page, and repairs the selector only when the page still does the same thing."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Kashif" }]
+dependencies = ["lxml>=5.3", "cssselect>=1.2", "html5lib>=1.1"]
+
+[project.scripts]
+selectormend = "selectormend.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/selectormend"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

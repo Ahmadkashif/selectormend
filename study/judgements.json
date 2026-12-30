@@ -1,0 +1,425 @@
+{
+ "policy": "One reviewer, an AI coding agent, read the old check and every control on the new page, before scoring and without seeing the tool's answers. 'same' means a user who wanted what the old control gave gets it from the listed new control. 'gone' means no control on the new page gives it. 'unclear' checks are left out of the scores.",
+ "census": {
+  "0": [
+   "linkedin.com/company/us-census-bureau"
+  ],
+  "1": [
+   "census.gov/foia"
+  ],
+  "2": [
+   "opens usa.gov/"
+  ],
+  "3": [
+   "opens census.gov/newsroom.html$"
+  ],
+  "4": [
+   "opens census.gov/library/visualizations.html"
+  ],
+  "5": [
+   "opens census.gov/newsroom/stories.html"
+  ],
+  "6": [
+   "opens census.gov/AmericaCounts"
+  ],
+  "7": [
+   "opens census.gov#content"
+  ],
+  "8": [
+   "opens census.gov/privacy"
+  ],
+  "9": [
+   "twitter.com/uscensusbureau"
+  ],
+  "10": [
+   "youtube.com/user/uscensusbureau"
+  ]
+ },
+ "cdc": {
+  "0": [
+   "types into field 'query'"
+  ],
+  "1": "gone",
+  "2": [
+   "opens cdc.gov/$"
+  ],
+  "3": "gone",
+  "4": [
+   "emergency.cdc.gov/radiation"
+  ],
+  "5": "gone",
+  "6": [
+   "opens wwwnc.cdc.gov/travel$"
+  ],
+  "7": "gone",
+  "8": [
+   "opens cdc.gov/mobile$"
+  ],
+  "9": "gone",
+  "10": [
+   "opens cdc.gov/od/foia"
+  ],
+  "11": [
+   "opens cdc.gov/Budget$"
+  ],
+  "12": [
+   "(?i)opens cdc.gov/vitalsigns$"
+  ],
+  "13": [
+   "opens cdc.gov/spanish$"
+  ]
+ },
+ "ssa": {
+  "0": "gone",
+  "1": "gone",
+  "2": [
+   "^Sign in\\|"
+  ],
+  "3": [
+   "opens ssa.gov/apply/check-application-or-appeal-status"
+  ],
+  "4": [
+   "twitter.com/socialsecurity"
+  ],
+  "5": "unclear",
+  "6": [
+   "opens ssa.gov/pubs"
+  ],
+  "7": "unclear",
+  "8": "gone",
+  "9": [
+   "check-eligibility-for-benefits"
+  ],
+  "10": "gone",
+  "11": [
+   "opens ssa.gov/retirement$"
+  ],
+  "12": "gone",
+  "13": [
+   "opens ssa.gov/forms"
+  ]
+ },
+ "nih": {
+  "0": [
+   "^Search the NIH Website\\|types"
+  ],
+  "1": [
+   "^Search Health Topics\\|types"
+  ],
+  "2": [
+   "^Search the NIH Guide\\|types"
+  ],
+  "3": [
+   "opens nih.gov/health-information$"
+  ],
+  "4": [
+   "opens niaid.nih.gov/$"
+  ],
+  "5": [
+   "opens jobs.nih.gov/$",
+   "opens hr.nih.gov/jobs$"
+  ],
+  "6": [
+   "opens nih.gov/news-events/nih-research-matters$"
+  ],
+  "7": "gone",
+  "8": [
+   "impact-nih-research$"
+  ],
+  "9": [
+   "opens nih.gov/$"
+  ],
+  "10": [
+   "opens report.nih.gov/$"
+  ],
+  "11": [
+   "medical-research-initiatives$"
+  ],
+  "12": "gone",
+  "13": [
+   "opens nimh.nih.gov/$"
+  ]
+ },
+ "fda": {
+  "0": [
+   "submits search to fda.gov/search"
+  ],
+  "1": [
+   "types into field 's' for search"
+  ],
+  "2": [
+   "opens fda.gov/cosmetics$"
+  ],
+  "3": [
+   "opens fda.gov/medical-devices$"
+  ],
+  "4": [
+   "compliance-actions-and-activities/warning-letters$"
+  ],
+  "5": "gone"
+ },
+ "epa": {
+  "0": [
+   "submits a form to www3.epa.gov/cgi-bin/redirect.pl"
+  ],
+  "1": [
+   "submits a form to www3.epa.gov/myem/envmap/myenv.find.html"
+  ],
+  "2": [
+   "submits search to search.epa.gov"
+  ],
+  "3": [
+   "^A-Z [Ii]ndex\\|"
+  ],
+  "4": "gone",
+  "5": "unclear",
+  "6": "gone",
+  "7": [
+   "opens epa.gov/radon$"
+  ],
+  "8": "gone",
+  "9": "gone",
+  "10": "gone",
+  "11": [
+   "opens flickr.com/photos/usepagov$"
+  ],
+  "12": [
+   "opens epa.gov/languages/korean$"
+  ],
+  "13": "gone"
+ },
+ "bls": {
+  "0": "gone",
+  "1": [
+   "submits a form to bls.gov/regions/news-release-finder.htm"
+  ],
+  "2": [
+   "^Historical News Release Tables\\|"
+  ],
+  "3": "unclear",
+  "4": "gone",
+  "5": [
+   "opens bls.gov/regions/southwest$"
+  ],
+  "6": [
+   "opens bls.gov/tus$"
+  ],
+  "7": "gone",
+  "8": [
+   "^Media\\|"
+  ],
+  "9": [
+   "opens bls.gov/audience/economists.htm$"
+  ],
+  "10": "gone",
+  "11": [
+   "opens bls.gov/bls/business.htm$"
+  ],
+  "12": [
+   "opens bls.gov/bls/occupation.htm$"
+  ]
+ },
+ "noaa": {
+  "0": [
+   "submits a form to noaa.gov/ "
+  ],
+  "1": [
+   "types into field 'query' for search"
+  ],
+  "2": [
+   "submits search to"
+  ],
+  "3": "gone",
+  "4": "gone",
+  "5": [
+   "opens noaa.gov/oceans-coasts$"
+  ],
+  "6": [
+   "opens youtube.com/usnoaagov$"
+  ],
+  "7": [
+   "^Staff Directory\\|"
+  ],
+  "8": "unclear",
+  "9": "unclear",
+  "10": [
+   "opens homelandsecurity.noaa.gov/$"
+  ],
+  "11": [
+   "opens usa.gov/$"
+  ],
+  "12": [
+   "opens noaa.gov/charting$"
+  ],
+  "13": [
+   "opens twitter.com/NOAA$"
+  ]
+ },
+ "uspto": {
+  "0": [
+   "submits search to search.uspto.gov/search"
+  ],
+  "1": "gone",
+  "2": [
+   "opens uspto.gov/learning-resources$"
+  ],
+  "3": [
+   "ip-programs-and-awards$"
+  ],
+  "4": [
+   "opens uspto.gov/trademarks/basics$"
+  ],
+  "5": [
+   "opens uspto.gov/patents/maintain/responding-office-actions$"
+  ],
+  "6": [
+   "^Trademark Timelines\\|"
+  ],
+  "7": [
+   "opens uspto.gov/about-us/events$"
+  ],
+  "8": "gone",
+  "9": [
+   "opens uspto.gov/trademarks/trademark-assignments-change-search-ownership$"
+  ]
+ },
+ "ed": {
+  "0": [
+   "types into field 'query' for search"
+  ],
+  "1": "gone",
+  "2": "gone",
+  "3": "unclear",
+  "4": [
+   "opens twitter.com/usedgov$"
+  ]
+ },
+ "sec": {
+  "0": [
+   "opens sec.gov/exams$"
+  ],
+  "1": [
+   "^Rulemaking Index\\|"
+  ],
+  "2": "gone",
+  "3": [
+   "^Credit Rating Agencies\\|"
+  ],
+  "4": [
+   "opens sec.gov/litigation/suspensions.shtml$"
+  ],
+  "5": [
+   "^What We Do\\|"
+  ],
+  "6": [
+   "opens sec.gov/litigation/admin.shtml$"
+  ],
+  "7": "gone",
+  "8": [
+   "opens sec.gov/whistleblower$"
+  ]
+ },
+ "archives": {
+  "0": [
+   "submits search to"
+  ],
+  "1": [
+   "types into field 'query' for search"
+  ],
+  "2": [
+   "opens archives.gov/social-media/youtube$"
+  ],
+  "3": "gone",
+  "4": [
+   "opens archives.gov/exhibits$"
+  ],
+  "5": [
+   "opens archives.gov/publications/prologue$"
+  ],
+  "6": "gone",
+  "7": [
+   "^Visit the National Archives Store\\|"
+  ],
+  "8": [
+   "opens archives.gov/preservation$"
+  ],
+  "9": [
+   "opens archives.gov/oig$"
+  ],
+  "10": [
+   "opens archives.gov/legislative$"
+  ],
+  "11": [
+   "opens archives.gov/fed-employees$"
+  ],
+  "12": [
+   "^Skip to main content\\|"
+  ],
+  "13": [
+   "opens archives.gov/social-media/twitter$"
+  ]
+ },
+ "usda": {
+  "0": [
+   "visitor.r20.constantcontact.com"
+  ],
+  "1": [
+   "^FOIA\\|"
+  ],
+  "2": [
+   "opens usda.gov/topics/farming$"
+  ],
+  "3": [
+   "opens usda.gov/media$"
+  ],
+  "4": [
+   "opens usda.gov/accessibility-statement$"
+  ],
+  "5": "gone",
+  "6": "gone"
+ },
+ "dol": {
+  "0": [
+   "types into field 'query' for search"
+  ],
+  "1": [
+   "submits search to"
+  ],
+  "2": "gone",
+  "3": "gone",
+  "4": [
+   "opens dol.gov/general/topic/benefits-leave$"
+  ],
+  "5": [
+   "opens dol.gov/newsroom$"
+  ],
+  "6": [
+   "opens bls.gov/$"
+  ],
+  "7": [
+   "^Skip to main content\\|"
+  ],
+  "8": [
+   "^Contact Us\\|"
+  ],
+  "9": "gone",
+  "10": "unclear",
+  "11": [
+   "opens dol.gov/general/topic/wages/minimumwage$"
+  ],
+  "12": [
+   "spanish-speakingtopic$"
+  ],
+  "13": [
+   "opens dol.gov/general/topic/workcomp$"
+  ]
+ },
+ "ons": {
+  "0": [
+   "^Data for UK population\\|"
+  ],
+  "1": "gone",
+  "2": "gone",
+  "3": "gone"
+ }
+}

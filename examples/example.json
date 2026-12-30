@@ -1,0 +1,62 @@
+[
+ {
+  "title": "Bureau of Labor Statistics, June 2019 to June 2023",
+  "note": "Real pages. Two of these features were dropped, and a lookalike sits close by.",
+  "old_file": "bls-2019.html",
+  "new_file": "bls-2023.html",
+  "old_url": "https://web.archive.org/web/20190615185134id_/https://www.bls.gov/",
+  "new_url": "https://web.archive.org/web/20230616051954id_/https://www.bls.gov/",
+  "checks": [
+   {
+    "name": "BLS Subscribe Submit",
+    "selector": "#dol-bar-subscribe",
+    "truth": "gone"
+   },
+   {
+    "name": "Benefits.gov website",
+    "selector": "ul:nth-of-type(5) > li:nth-of-type(6) > a",
+    "truth": "gone"
+   },
+   {
+    "name": "go button",
+    "selector": "form:nth-of-type(2) > input",
+    "truth": "same"
+   },
+   {
+    "name": "American Time Use Survey",
+    "selector": "li:nth-of-type(24) > a",
+    "truth": "same"
+   },
+   {
+    "name": "Media",
+    "selector": "div.grid-box:nth-of-type(2) > ul.grid-links > li:nth-of-type(4) > a",
+    "truth": "same"
+   }
+  ]
+ },
+ {
+  "title": "National Archives, June 2015 to June 2019",
+  "note": "Real pages. The last answer is a mistake, kept here on purpose: a news item linked to the news page, so the tool settled for the general news link.",
+  "old_file": "archives-2015.html",
+  "new_file": "archives-2019.html",
+  "old_url": "https://web.archive.org/web/20150615210257id_/http://www.archives.gov/",
+  "new_url": "https://web.archive.org/web/20190616012150id_/https://www.archives.gov/",
+  "checks": [
+   {
+    "name": "Preservation",
+    "selector": "div.menu:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(5) > a",
+    "truth": "same"
+   },
+   {
+    "name": "The National Archives Foundation is offering a free trip to Washington for July 4th.",
+    "selector": "div.newsTicker > ul > li:nth-of-type(3) > a",
+    "truth": "gone"
+   },
+   {
+    "name": "All research rooms will be closed on July 3 and 4 for the Independence Day...",
+    "selector": "div.newsTicker > ul > li:nth-of-type(1) > a",
+    "truth": "gone"
+   }
+  ]
+ }
+]
